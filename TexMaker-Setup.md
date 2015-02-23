@@ -1,6 +1,8 @@
 ## Change Makeindex
 ![Change Makeindex](http://kalledk.github.io/KTIB/images/Texmaker/Step01.png)
 
+makeindex %.glo -s %.ist -t %.glg -o %.gls
+
 ## Change to Quick build
 ![Change to Quick build](http://kalledk.github.io/KTIB/images/Texmaker/Step02.png)
 
